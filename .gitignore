@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+data/drifted/
+models/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+.venv/
